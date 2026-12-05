@@ -1,0 +1,3 @@
+.create-post { display: flex; flex-direction: column; gap: 10px; background: #fff; padding: 16px; border-radius: 12px; margin-bottom: 20px; }
+.create-post input, .create-post textarea { padding: 10px; border: 1px solid #ddd; border-radius: 8px; }
+.create-post button { padding: 10px; background: #2563eb; color: white; border: none; border-radius: 8px; cursor: pointer; }
